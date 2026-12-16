@@ -11,8 +11,8 @@ android {
         applicationId = "com.simpleps.android"
         minSdk = 26
         targetSdk = 35
-        versionCode = 4
-        versionName = "3.0.0"
+        versionCode = 7
+        versionName = "6.0.0"
     }
 
     buildTypes {
